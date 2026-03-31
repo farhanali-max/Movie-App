@@ -1,0 +1,6 @@
+first we make navbar that contain movie name , and search bar in right and favorite section 
+then we make MovieCard that contain popular movies that all are get from dynamic data like tmdb app
+we set auto slides movies length from 3 to 7 
+api key to mil gi lakin api links kaha se li moview ko get krny k liya and movie ki image ko get krny k liya 
+movie details onMovie click for  the part of code in once a month in hollowen in the section
+movies are going to next part in this example of 
